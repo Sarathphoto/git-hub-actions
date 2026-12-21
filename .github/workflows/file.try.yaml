@@ -1,0 +1,9 @@
+name: First_try
+on:
+  workflow_dispatch:
+jobs:
+  First_trying_job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: print the file
+        run: echo " Hello world"
