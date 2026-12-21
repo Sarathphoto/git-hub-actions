@@ -1,0 +1,12 @@
+  name: Final_test
+  on:
+      workflow_dispatch:
+  jobs:
+      Final_trial:
+        runs-on: Unbuntu-latest
+        steps:
+          - name: Final_test
+            run: echo " print successful"
+          - name: final_test2
+            run: echo "need to print"
+          
