@@ -1,0 +1,13 @@
+name: multiple_steps
+on:
+    workflow_dispatch
+jobs:
+    multiple_step:
+      runs-on: ubuntu-latest
+      steps:
+        - name: print step one 
+          run: echo " step on successful"
+        - name: print step tow
+          run: echo " print step two"
+        - name: print step three
+          run: echo " print three"
