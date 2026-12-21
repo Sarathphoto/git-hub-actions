@@ -1,0 +1,8 @@
+name: First file
+on:
+  workflow_dispatch
+job:
+  First_workflpow file:
+  runs-on: unbuntu latest
+    - name: print file
+      run: echo " print test file"
