@@ -3,7 +3,7 @@ on:
   workflow_dispatch
 jobs:
   Multiple_jobs:
-    runs-on: Unbuntu-latest     
+    runs-on: ubuntu-latest     
     steps:
      - name: Trying to Multiple_jobs
        run: echo " print Multiple_jobs running" 
@@ -11,4 +11,17 @@ jobs:
        run: echo " date`"
      - name: Print file
        run: echo " run the file"
+  Trying_different:
+    runs-on: ubuntu-latest  
+    steps: 
+     - name: execute the file with java\
+       run: Hello we need to execute
+     - name: simple tips to do more
+       run: echo " need a specific  time "   
+  Doing_date:
+    runs-on: ubuntu-latest
+      steps:
+       - name: Date information is updating 
+         print: date
+
   
