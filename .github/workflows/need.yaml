@@ -1,0 +1,22 @@
+name: Trying_need_concept
+on:
+  workflow_dispatch:
+jobs:
+  Build-job:
+    runs-on: ubuntu-latest
+    steps:
+     - name: Build
+       run: |
+             Echo " Hello build started "
+             sleep 5
+             echo " build  completeed "
+  testing-job:
+    runs-on: ubuntu-latest  
+    steps:
+     - name: Test
+       run:  |
+           echo " testing started"
+           sleep  5
+           echo " Tesing completed"
+           
+ 
