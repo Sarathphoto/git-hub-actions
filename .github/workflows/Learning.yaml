@@ -1,0 +1,13 @@
+name: learning
+on:
+ workflow_dispatch
+jobs:
+  Learning_part1:
+   runs-on: ubuntu-latest
+   steps:
+    - name: Day 1 learning
+      run: echo " print day 1 of learning "
+    - name: who we learn in day 1
+      run: echo " print date "
+    - name: Date information
+      run: date
