@@ -9,4 +9,4 @@ jobs:
      - name: Checking the push command 
        run: |
             echo " hello world "
-            echo " ${{github.ref_name}}
+            echo " ${{github.ref_name}}""
