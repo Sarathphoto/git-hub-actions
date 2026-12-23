@@ -1,4 +1,4 @@
-name: Trying_need_concept
+name: Trying_need_concept1
 on:
   workflow_dispatch:
 jobs:
@@ -11,6 +11,7 @@ jobs:
              sleep 5
              echo " build  completeed "
   testing-job:
+    needs: Build-job
     runs-on: ubuntu-latest  
     steps:
      - name: Test
