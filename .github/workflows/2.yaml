@@ -2,12 +2,9 @@ name: 2nd_workflow
 on: 
   workflow_dispatch
 jobs:
-    trying_attempt:
-      runs-on: Unbuntu-latest
-      steps:
-        - name: trying multiple steps
-          run: echo " trying steps "
-        - name: trying 1 extra step
-          run: echo " print the first step"
-        - name: trying 2 nd step
-          run: echo " print 2nd step"
+  trying_attempt:
+    runs-on: ubuntu-latest
+    steps:
+     - name: trying multiple steps
+       run: echo " trying steps "
+      
