@@ -20,8 +20,8 @@ jobs:
        run: echo " need a specific  time "   
   Doing_date:
     runs-on: ubuntu-latest
-      steps:
-       - name: Date information is updating 
-         print: date
+    steps:
+     - name: Date information is updating 
+       run: date
 
   
