@@ -7,7 +7,7 @@ jobs:
     steps:
      - name: Build
        run: |
-             Echo " Hello build started "
+             echo " Hello build started "
              sleep 5
              echo " build  completeed "
   testing-job:
@@ -18,5 +18,5 @@ jobs:
            echo " testing started"
            sleep  5
            echo " Tesing completed"
-           
+
  
