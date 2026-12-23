@@ -8,14 +8,14 @@ jobs:
      - name: Trying to Multiple_jobs
        run: echo " print Multiple_jobs running" 
      - name: Showing date
-       run: echo " date`"
+       run: echo " Date need to print "
      - name: Print file
        run: echo " run the file"
   Trying_different:
     runs-on: ubuntu-latest  
     steps: 
-     - name: execute the file with java\
-       run: Hello we need to execute
+     - name: execute the file with java
+       run: echo "Final check "
      - name: simple tips to do more
        run: echo " need a specific  time "   
   Doing_date:
