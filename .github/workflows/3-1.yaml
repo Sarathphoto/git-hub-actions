@@ -1,6 +1,6 @@
-name: Multiple_job
+name: Multiple1_job
 on:
-  workflow_dispatch
+  workflow_dispatch:
 jobs:
   Multiple_jobs:
     runs-on: ubuntu-latest     
