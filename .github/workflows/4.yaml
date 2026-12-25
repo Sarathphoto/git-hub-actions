@@ -1,6 +1,5 @@
 name: Learning_push
 on: 
-  workflow_dispatch:
   push:
 jobs:
   First_push:

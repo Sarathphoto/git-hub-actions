@@ -1,0 +1,16 @@
+name: Learning_push
+on: 
+  push:
+jobs:
+  First_push:
+    runs-on: ubuntu-latest
+    steps:
+     - name: Checking the push command 
+       run: |
+            echo " hello world "
+            echo " ${{github.ref_name}}"
+            echo "${{github.event_name}}"
+            echo "${{github.actor}}"
+            echo "${{github.sha}}"
+            echo "${{github.repository}}"
+          
