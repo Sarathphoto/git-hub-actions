@@ -10,3 +10,8 @@ jobs:
        run: |
             echo " hello world "
             echo " ${{github.ref_name}}"
+            echo "${{github.event_name}}"
+            echo "${{github.actor}}"
+            echo "${{github.sha}}"
+            echo "${{github.repository}}"
+          
