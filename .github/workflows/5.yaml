@@ -1,4 +1,4 @@
-name: Learning_push
+name: Learning1_push
 on: 
   push:
 jobs:
