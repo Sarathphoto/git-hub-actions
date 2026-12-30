@@ -11,6 +11,8 @@ jobs:
          Employee_role: Devops
          Employee_location: India
        run: |
+         echo " ---------------------------------------"
+         echo " Printing the employee information"
          echo " Name of the employee : $Employee_name"
          echo " Role  : $Employee_role "  
          echo " Location  : $Employee_location "
