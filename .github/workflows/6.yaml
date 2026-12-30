@@ -11,6 +11,6 @@ jobs:
     steps:
      - name: Creating env
        run: |
-            echo " Name of the employe :  {{Employee name}}
-            echo " Role {{Employee role}}"
+            echo " Name of the employee : $Employee name"
+            echo " Role  : $Employee role "
 
