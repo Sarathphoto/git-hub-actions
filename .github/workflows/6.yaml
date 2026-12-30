@@ -1,0 +1,16 @@
+name: Env file
+on:
+  workflow_dispatch
+jobs:
+  pratice_env:
+    env:
+      Employee name : Sarath
+      Employee role : Devops
+    runs-on: ubuntu-latest
+    
+    steps:
+     - name: Creating env
+       run: |
+            echo " Name of the employe :  {{Employee name}}
+            echo " Role {{Employee role}}"
+
