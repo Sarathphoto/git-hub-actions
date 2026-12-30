@@ -9,6 +9,8 @@ jobs:
        env:
          Employee_name: Sarath
          Employee_role: Devops
+         Employee_location: India
        run: |
          echo " Name of the employee : $Employee_name"
          echo " Role  : $Employee_role "  
+         echo " Location  : $Employee_location "
