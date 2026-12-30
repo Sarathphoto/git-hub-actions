@@ -1,17 +1,14 @@
- name: 1.Env_pratice file
- on:
-   workflow_dispatch
- jobs:
-   pratice_env: 
-     runs-on: ubuntu-latest
-     steps:
-     env:
-       employee_name: sarath
-       employee_role: Devops
-       -name: Printing the emplpoyee details
-        run: |
-          echo " name of the employee : $employee_name"
-          echo "role of the employee : $employee_role"
-     
-      
-        
+name: pratice1_workfolw
+on:
+  workflow_dispatch
+jobs:
+  pratice_env1:
+    runs-on: ubuntu-latest
+    steps:
+     - name: pratice1
+       env:
+         Employee_name: Sarath
+         Employee_role: Devops
+       run: |
+         echo " Name of the employee : $Employee_name"
+         echo " Role  : $Employee_role "  
