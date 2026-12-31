@@ -1,0 +1,18 @@
+name: Test_workflow
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test_job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Testing Hello World - 1
+        run: echo "Hello World"
+
+      - name: Testing Hello World - 2
+        run: echo "Hello World"
+
+      - name: Testing Hello World - 3
+        run: echo "Hello World"
